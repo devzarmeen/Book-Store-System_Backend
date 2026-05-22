@@ -275,18 +275,6 @@ DELETE /api/items/:id
 
 ---
 
-# 📸 Screenshots Included
-
-✅ POST API Response  
-✅ GET All Books  
-✅ GET Single Book  
-✅ PUT Update Request  
-✅ DELETE Request  
-✅ MongoDB Compass  
-✅ VS Code Project Structure  
-
----
-
 # 🔗 GitHub Commands
 
 ```bash
